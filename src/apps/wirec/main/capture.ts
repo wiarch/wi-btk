@@ -32,7 +32,7 @@ async function readCaptureFile(path: string): Promise<Buffer> {
 }
 
 async function captureViaScrot(): Promise<Buffer> {
-  const output = join(tmpdir(), `wi-rec-scrot-${Date.now()}.png`);
+  const output = join(tmpdir(), `wi-btk-scrot-${Date.now()}.png`);
   return withSystemPath(async () => {
     await execFileAsync('scrot', ['-o', output], { maxBuffer: 1024 * 1024 });
     return readCaptureFile(output);
@@ -40,7 +40,7 @@ async function captureViaScrot(): Promise<Buffer> {
 }
 
 async function captureViaGrim(): Promise<Buffer> {
-  const output = join(tmpdir(), `wi-rec-grim-${Date.now()}.png`);
+  const output = join(tmpdir(), `wi-btk-grim-${Date.now()}.png`);
   return withSystemPath(async () => {
     await execFileAsync('grim', [output], { maxBuffer: 1024 * 1024 });
     return readCaptureFile(output);
@@ -48,7 +48,7 @@ async function captureViaGrim(): Promise<Buffer> {
 }
 
 async function captureViaImport(): Promise<Buffer> {
-  const output = join(tmpdir(), `wi-rec-import-${Date.now()}.png`);
+  const output = join(tmpdir(), `wi-btk-import-${Date.now()}.png`);
   await execFileAsync('import', ['-window', 'root', output], {
     maxBuffer: 1024 * 1024,
   });

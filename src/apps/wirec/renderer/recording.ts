@@ -1412,7 +1412,7 @@ window.wiRecRecording.onStart((payload: RecordingPayload) => {
       updateStartButton();
     })
     .catch(() => {
-      console.error('[WI-Rec] failed to load recording frame');
+      console.error('[WI-BTK] failed to load recording frame');
     });
 });
 

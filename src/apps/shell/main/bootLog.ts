@@ -4,10 +4,10 @@ import { join } from 'node:path';
 
 function logDir(): string {
   if (process.platform === 'win32') {
-    return join(process.env.APPDATA || homedir(), 'WI-Rec', 'logs');
+    return join(process.env.APPDATA || homedir(), 'WI-BTK', 'logs');
   }
 
-  return join(homedir(), '.config', 'wi-rec', 'logs');
+  return join(homedir(), '.config', 'wi-btk', 'logs');
 }
 
 const LOG_FILE = join(logDir(), 'boot.log');

@@ -9,5 +9,3 @@ Si no arranca, revisa el log:
   %APPDATA%\WI-BTK\logs\boot.log
 
 La aplicación puede ejecutarse en la bandeja del sistema, junto al reloj o en los iconos ocultos.
-
-WI-Rec es el módulo de captura integrado en WI-BTK; no es el nombre del producto completo.

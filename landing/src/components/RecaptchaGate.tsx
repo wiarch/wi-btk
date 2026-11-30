@@ -10,7 +10,7 @@ export function RecaptchaGate({ verified, onVerify }: Props) {
   void onVerify;
   return (
     <View style={styles.wrap}>
-      <Text style={styles.title}>Descargar WI-Rec</Text>
+      <Text style={styles.title}>Descargar WI-BTK</Text>
       <Text style={styles.hint}>Abre esta página en el navegador para descargar.</Text>
       {verified ? null : (
         <Text style={styles.note}>reCAPTCHA disponible solo en web.</Text>

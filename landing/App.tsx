@@ -50,7 +50,7 @@ export default function App() {
           </View>
         </View>
 
-        <Section title="Un módulo de la suite: WI-Rec">
+        <Section title="Interfaz">
           <UiMockups />
         </Section>
 

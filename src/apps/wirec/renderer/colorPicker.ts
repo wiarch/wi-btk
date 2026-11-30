@@ -927,7 +927,7 @@ window.wiRecColorPicker.onStart((payload: ColorPickerPayload) => {
       window.wiRecColorPicker.signalContentReady();
     })
     .catch(() => {
-      console.error('[WI-Rec] failed to load color picker frame');
+      console.error('[WI-BTK] failed to load color picker frame');
       window.wiRecColorPicker.signalContentReady();
     });
 });

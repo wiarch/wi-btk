@@ -13,7 +13,7 @@ export const features: Feature[] = [
   },
   {
     icon: '📷',
-    title: 'WI-Rec · Captura y grabación',
+    title: 'Captura y grabación',
     description:
       'Capturas de pantalla, anotaciones, grabación, cámara superpuesta y selector de color en un módulo dedicado.',
   },
@@ -44,8 +44,8 @@ export const features: Feature[] = [
 ];
 
 export const hotkeys = [
-  { action: 'Captura región (WI-Rec)', keys: 'Alt+Shift+S' },
-  { action: 'Grabación (WI-Rec)', keys: 'Alt+Shift+R' },
+  { action: 'Captura región', keys: 'Alt+Shift+S' },
+  { action: 'Grabación', keys: 'Alt+Shift+R' },
   { action: 'Iniciar grabación', keys: 'Enter' },
   { action: 'Pausar / reanudar', keys: 'F2' },
   { action: 'Detener grabación', keys: 'F3' },
@@ -58,5 +58,5 @@ export const meta = {
   repo: 'https://github.com/wiarch/wi-btk',
   author: 'WI Arch',
   authorUrl: 'https://wiarch.com/',
-  tagline: 'Una suite modular de herramientas de escritorio para Windows y Linux.',
+  tagline: 'Basic Tools Kit modular para Windows y Linux.',
 };

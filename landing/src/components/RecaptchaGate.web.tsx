@@ -17,7 +17,7 @@ export function RecaptchaGate({ verified, onVerify }: Props) {
 
   return (
     <View style={styles.wrap}>
-      <Text style={styles.title}>Descargar WI-Rec</Text>
+      <Text style={styles.title}>Descargar WI-BTK</Text>
       <Text style={styles.hint}>
         Completa la verificación para desbloquear los instaladores.
       </Text>

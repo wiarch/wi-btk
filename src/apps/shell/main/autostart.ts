@@ -3,7 +3,8 @@ import { homedir } from 'node:os';
 import { join } from 'node:path';
 import { app } from 'electron';
 
-const DESKTOP_NAME = 'wi-rec.desktop';
+const DESKTOP_NAME = 'wi-btk.desktop';
+const LEGACY_DESKTOP_NAME = 'wi-rec.desktop';
 
 function linuxAutostartPath(): string {
   return join(homedir(), '.config', 'autostart', DESKTOP_NAME);
@@ -25,8 +26,16 @@ async function fileExists(path: string): Promise<boolean> {
   }
 }
 
+async function removeLegacyAutostart(): Promise<void> {
+  const legacyPath = join(homedir(), '.config', 'autostart', LEGACY_DESKTOP_NAME);
+  if (await fileExists(legacyPath)) {
+    await unlink(legacyPath);
+  }
+}
+
 async function setLinuxAutostart(enabled: boolean): Promise<void> {
   const filePath = linuxAutostartPath();
+  await removeLegacyAutostart();
 
   if (!enabled) {
     if (await fileExists(filePath)) {

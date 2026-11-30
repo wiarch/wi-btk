@@ -5,15 +5,15 @@ import { app } from 'electron';
 
 function getLogFile(): string {
   try {
-    return join(app.getPath('userData'), 'wi-rec.log');
+    return join(app.getPath('userData'), 'wi-btk.log');
   } catch {
-    return join(homedir(), '.config', 'wi-rec', 'wi-rec.log');
+    return join(homedir(), '.config', 'wi-btk', 'wi-btk.log');
   }
 }
 
 export async function log(message: string): Promise<void> {
   const line = `[${new Date().toISOString()}] ${message}\n`;
-  console.log(`[WI-Rec] ${message}`);
+  console.log(`[WI-BTK] ${message}`);
 
   try {
     const logFile = getLogFile();

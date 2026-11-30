@@ -6,7 +6,7 @@
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "dark",
-    "scheme": "wibtk",
+    "scheme": "wi-btk",
     "ios": {
       "supportsTablet": true
     },
@@ -20,9 +20,9 @@
       "bundler": "metro",
       "output": "single",
       "favicon": "./assets/favicon.png",
-      "name": "WI-BTK — Suite modular de herramientas",
+      "name": "WI-BTK — Basic Tools Kit",
       "shortName": "WI-BTK",
-      "description": "Suite modular de herramientas de escritorio para Windows y Linux. Instala solo los módulos que necesitas.",
+      "description": "Basic Tools Kit modular para Windows y Linux. Open source por WI Arch.",
       "themeColor": "#0c0e14",
       "backgroundColor": "#0c0e14"
     }

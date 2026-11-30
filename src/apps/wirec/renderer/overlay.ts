@@ -723,7 +723,7 @@ window.wiRec.onScreenshotReady((payload: ScreenshotPayload) => {
       }
     })
     .catch(() => {
-      console.error('[WI-Rec] failed to load frozen capture frame');
+      console.error('[WI-BTK] failed to load frozen capture frame');
     });
 });
 

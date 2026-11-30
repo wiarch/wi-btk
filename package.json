@@ -2,7 +2,7 @@
   "name": "wi-btk",
   "productName": "WI-BTK",
   "version": "1.0.0",
-  "description": "Modular desktop utility suite for Windows and Linux",
+  "description": "WI Basic Tools Kit for Windows and Linux",
   "author": {
     "name": "wiarch",
     "email": "dev@wiarch.local"

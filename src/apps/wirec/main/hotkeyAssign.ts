@@ -81,7 +81,7 @@ export async function assignHotkeyWithConflictCheck(
     const response = await dialog.showMessageBox({
       type: 'warning',
       buttons: [t(language, 'settings.conflictCancel')],
-      title: 'WI-Rec',
+      title: 'WI-BTK',
       message: t(language, 'settings.hotkeyNeedsModifierTitle'),
       detail: t(language, 'settings.hotkeyNeedsModifierBody', {
         hotkey: formatHotkeyForUi(normalized),
@@ -104,7 +104,7 @@ export async function assignHotkeyWithConflictCheck(
       ],
       defaultId: 0,
       cancelId: 1,
-      title: 'WI-Rec',
+      title: 'WI-BTK',
       message: t(language, 'settings.conflictInternalTitle'),
       detail: t(language, 'settings.conflictInternalBody', {
         hotkey: formatHotkeyForUi(normalized),
@@ -129,7 +129,7 @@ export async function assignHotkeyWithConflictCheck(
       ],
       defaultId: 1,
       cancelId: 1,
-      title: 'WI-Rec',
+      title: 'WI-BTK',
       message: t(language, 'settings.conflictExternalTitle'),
       detail: t(language, 'settings.conflictExternalBody', {
         hotkey: formatHotkeyForUi(normalized),
@@ -150,7 +150,7 @@ export async function assignHotkeyWithConflictCheck(
     await dialog.showMessageBox({
       type: 'warning',
       buttons: ['OK'],
-      title: 'WI-Rec',
+      title: 'WI-BTK',
       message: t(language, 'settings.hotkeyPrintScreenLinuxTitle'),
       detail: t(language, 'settings.hotkeyPrintScreenLinuxBody', {
         hotkey: formatHotkeyForUi(normalized),
